@@ -1,0 +1,40 @@
+name: Draw Keymap
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'config/*.keymap'
+      - 'keymap-drawer/*.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install keymap-drawer
+        run: pip install keymap-drawer
+
+      - name: Parse and draw keymap
+        run: |
+          keymap parse -c 10 -z config/roBa.keymap > keymap-drawer/roBa.yaml
+          keymap draw keymap-drawer/roBa.yaml > keymap-drawer/roBa.svg
+
+      - name: Commit and push updated keymap image
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add keymap-drawer/roBa.yaml keymap-drawer/roBa.svg
+          git diff --staged --quiet || (git commit -m "[Draw]" && git push)
