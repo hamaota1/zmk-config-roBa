@@ -100,8 +100,6 @@
 &kp Z           &kp X             &kp C         &kp V         &kp B        &kp TAB                        &kp LC(SPACE)  &kp N          &kp M  &kp COMMA  &kp DOT  &kp SLASH
 &kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_GUI  &lt 1 SPACE  &lt_to_layer_0 3 CAPSLOCK      &lt 2 ENTER    &kp BACKSPACE                             &lt 6 RIGHT_SHIFT
             >;
-
-            sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
         };
 
         FUNCTION {
