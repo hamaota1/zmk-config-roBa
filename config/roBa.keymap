@@ -107,12 +107,12 @@
             >;
         };
 
-        ARROW {
+        SHORT {
             bindings = <
-&kp LA(LC(E))      &kp LC(LA(R))         &kp LA(LC(T))         &kp LC(LA(U))  &kp LA(LC(I))                          &trans  &trans  &trans  &trans  &trans
-&kp LA(LC(D))      &kp LA(LC(F))         &kp LA(LC(G))         &kp LA(LC(J))  &kp LA(LC(K))      &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&kp LA(LC(EQUAL))  &kp LG(LS(NUMBER_3))  &kp LS(LG(NUMBER_4))  &kp LG(MINUS)  &kp LG(LS(EQUAL))  &trans      &trans  &trans  &trans  &trans  &trans  &trans
-&trans             &trans                &trans                &trans         &trans             &trans      &trans  &trans                          &trans
+&kp LA(LC(E))      &kp LC(LA(R))         &kp LA(LC(T))         &kp LC(LA(U))  &kp LA(LC(I))                             &kp PLUS   &kp N7  &kp N8  &kp N9  &kp ASTERISK
+&kp LA(LC(D))      &kp LA(LC(F))         &kp LA(LC(G))         &kp LA(LC(J))  &kp LA(LC(K))      &trans      &kp COMMA  &kp MINUS  &kp N4  &kp N5  &kp N6  &kp FSLH
+&kp LA(LC(EQUAL))  &kp LG(LS(NUMBER_3))  &kp LS(LG(NUMBER_4))  &kp LG(MINUS)  &kp LG(LS(EQUAL))  &trans      &kp DOT    &kp N0     &kp N1  &kp N2  &kp N3  &kp EQUAL
+&trans             &trans                &trans                &trans         &trans             &trans      &trans     &trans                             &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
