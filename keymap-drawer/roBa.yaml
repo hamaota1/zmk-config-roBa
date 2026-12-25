@@ -16,113 +16,69 @@ layers:
   - D
   - F
   - G
-  - Sft+Gui+S
-  - '-'
+  - ESCAPE
+  - TAB
   - H
   - J
   - K
   - L
   - ''''
-  - {t: Z, h: LEFT SHIFT}
+  - Z
   - X
   - C
   - V
   - B
-  - ':'
-  - ;
+  - TAB
+  - Ctl+SPACE
   - N
   - M
   - ','
   - .
   - /
-  - LCTRL
-  - LEFT WIN
+  - LEFT SHIFT
+  - LEFT CONTROL
   - LEFT ALT
-  - {t: '&to_layer_0 INT_HENKAN', h: '6'}
-  - {t: SPACE, h: NUM}
-  - {t: '&to_layer_0 INT_MUHENKAN', h: ARROW}
+  - LEFT GUI
+  - {t: SPACE, h: FUNCTION}
+  - {t: '&to_layer_0 CAPSLOCK', h: SHORT}
+  - {t: ENTER, h: NUM_ARROW}
   - BACKSPACE
-  - {t: ENTER, h: FUNCTION}
-  - DEL
+  - {t: RIGHT SHIFT, h: '6'}
   FUNCTION:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - F1
   - F2
   - F3
   - F4
   - F5
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - F13
   - F6
   - F7
   - F8
   - F9
   - F10
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - F11
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - F12
-  NUM:
-  - '-'
-  - KP 7
-  - KP 8
-  - KP 9
-  - +
-  - ^
-  - '&'
-  - '~'
-  - (
-  - )
-  - /
-  - KP 4
-  - KP 5
-  - KP 6
-  - '*'
-  - Ctl+Alt+KP 0
-  - _
-  - '!'
-  - '@'
-  - '#'
-  - $
-  - '%'
-  - {t: KP 0, h: LEFT SHIFT}
-  - KP 1
-  - KP 2
-  - KP 3
-  - .
-  - '='
-  - {t: ▽, type: trans}
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '`'
   - '['
   - ']'
-  - '{'
-  - '}'
   - \
+  - '-'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '='
+  - ''''
+  - LANG4
+  - F11
+  - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -131,42 +87,86 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '|'
-  ARROW:
-  - ESCAPE
-  - Ctl+Sft+TAB
-  - UP ARROW
-  - Ctl+TAB
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - HOME
+  NUM_ARROW:
+  - +
+  - '7'
+  - '8'
+  - '9'
+  - '*'
+  - Ctl+LEFT
   - LEFT ARROW
+  - UP ARROW
+  - RIGHT
+  - Ctl+RIGHT
+  - '-'
+  - '4'
+  - '5'
+  - '6'
+  - /
+  - ESC
+  - TAB
+  - Gui+-
+  - Ctl+DOWN
   - DOWN ARROW
-  - RIGHT ARROW
-  - END
+  - Ctl+UP ARROW
+  - Gui+Sft+=
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '='
+  - ','
+  - .
+  - BRIGHTNESS DEC
+  - BRIGHTNESS INC
+  - MUTE
+  - VOLUME DOWN
+  - VOLUME UP
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LEFT SHIFT
-  - Gui+Sft+LEFT ARROW
-  - {t: ▽, type: trans}
-  - Gui+Sft+RIGHT ARROW
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  SHORT:
+  - Alt+Ctl+E
+  - Ctl+Alt+R
+  - Alt+Ctl+T
+  - Ctl+Alt+U
+  - Alt+Ctl+I
+  - +
+  - '7'
+  - '8'
+  - '9'
+  - '*'
+  - Alt+Ctl+D
+  - Alt+Ctl+F
+  - Alt+Ctl+G
+  - Alt+Ctl+J
+  - Alt+Ctl+K
   - {t: ▽, type: trans}
+  - ','
+  - '-'
+  - '4'
+  - '5'
+  - '6'
+  - /
+  - Alt+Ctl+=
+  - Gui+Sft+3
+  - Sft+Gui+4
+  - Gui+-
+  - Gui+Sft+=
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - .
+  - '0'
+  - '1'
+  - '2'
+  - '3'
+  - '='
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -286,7 +286,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - BT CLR
   - {t: ▽, type: trans}
   - '1'
   - '2'
@@ -298,24 +298,30 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - BT CLR
+  - BT CLR ALL
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - BT CLR ALL
 combos:
-- p: [11, 12]
+- p: [1, 2]
   k: TAB
-- p: [12, 13]
-  k: Sft+TAB
-- p: [11, 10]
-  k: '&to_layer_0 INT_MUHENKAN'
+- p: [0, 1]
+  k: ESC
+- p: [8, 9]
+  k: Ctl+TAB
+- p: [7, 8]
+  k: Ctl+Sft+TAB
 - p: [20, 21]
-  k: '"'
-- p: [24, 25]
-  k: '='
+  k: Gui++
+- p: [19, 20]
+  k: Gui+-
+- p: [6, 7]
+  k: Gui+RIGHT
+- p: [5, 6]
+  k: Gui+LEFT
