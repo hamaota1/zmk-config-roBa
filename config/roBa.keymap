@@ -95,10 +95,10 @@
 
         default_layer {
             bindings = <
-&kp Q           &kp W             &kp E         &kp R         &kp T                                                    &kp Y          &kp U  &lt 5 I    &kp O    &kp P
-&kp A           &kp S             &kp D         &kp F         &kp G        &kp ESCAPE                     &kp TAB      &kp H          &kp J  &kp K      &kp L    &kp SQT
-&kp Z           &kp X             &kp C         &kp V         &kp B        &kp TAB                        &kp CAPS     &kp N          &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_GUI  &lt 1 SPACE  &lt_to_layer_0 3 CAPSLOCK      &lt 2 ENTER  &kp BACKSPACE                             &lt 6 RIGHT_SHIFT
+&kp Q           &kp W             &kp E         &kp R         &kp T                                                           &kp Y          &kp U  &lt 5 I    &kp O    &kp P
+&kp A           &kp S             &kp D         &kp F         &kp G        &kp ESCAPE                     &kp TAB             &kp H          &kp J  &kp K      &kp L    &kp SQT
+&kp Z           &kp X             &kp C         &kp V         &kp B        &kp TAB                        &kp LC(LANGUAGE_4)  &kp N          &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_GUI  &lt 1 SPACE  &lt_to_layer_0 3 CAPSLOCK      &lt 2 ENTER         &kp BACKSPACE                             &lt 6 RIGHT_SHIFT
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
