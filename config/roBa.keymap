@@ -31,27 +31,42 @@
 
         tab {
             bindings = <&kp TAB>;
-            key-positions = <11 12>;
+            key-positions = <12 1 2>;
         };
 
-        shift_tab {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <12 13>;
+        escape {
+            bindings = <&kp ESC>;
+            key-positions = <0 1>;
         };
 
-        muhennkann {
-            bindings = <&to_layer_0 INT_MUHENKAN>;
-            key-positions = <11 10>;
+        RightTab {
+            bindings = <&kp LC(TAB)>;
+            key-positions = <8 9>;
         };
 
-        double_quotation {
-            bindings = <&kp DOUBLE_QUOTES>;
+        LeftTab {
+            bindings = <&kp LC(LS(TAB))>;
+            key-positions = <7 8>;
+        };
+
+        Inc {
+            bindings = <&kp LG(PLUS)>;
             key-positions = <20 21>;
         };
 
-        eq {
-            bindings = <&kp EQUAL>;
-            key-positions = <24 25>;
+        Dec {
+            bindings = <&kp LG(MINUS)>;
+            key-positions = <19 20>;
+        };
+
+        Fwd {
+            bindings = <&kp LG(RIGHT)>;
+            key-positions = <6 7>;
+        };
+
+        Bwd {
+            bindings = <&kp LG(LEFT)>;
+            key-positions = <5 6>;
         };
     };
 
